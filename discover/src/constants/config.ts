@@ -32,7 +32,6 @@ export const CARDS_CONFIG: { featured: CardConfig[]; dApps: CardConfig[]; toolin
       imgSrc: 'https://assets.oasis.io/rose-app-discover/RoseWallet.svg',
       externalLink: 'https://wallet.oasis.io/',
     },
-
     {
       title: 'Oasis Explorer',
       imgSrc: 'https://assets.oasis.io/rose-app-discover/OasisExplorer.svg',
