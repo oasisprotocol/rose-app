@@ -21,15 +21,9 @@ export const App: FC = () => {
             <Card isFeatured isHero={index === 0} key={cardConfig.title} {...cardConfig} />
           ))}
         </div>
-        <h2 className={classes.dAppsTitle}>dApps</h2>
+        <h2 className={classes.dAppsTitle}>dApps & Tooling</h2>
         <div className={classes.dApps}>
-          {dApps.map(cardConfig => (
-            <Card key={cardConfig.title} {...cardConfig} />
-          ))}
-        </div>
-        <h2 className={classes.toolingTitle}>Tooling</h2>
-        <div className={classes.tooling}>
-          {tooling.map(cardConfig => (
+          {[...dApps, ...tooling].map(cardConfig => (
             <Card key={cardConfig.title} {...cardConfig} />
           ))}
         </div>
