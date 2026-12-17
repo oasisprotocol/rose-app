@@ -12,6 +12,13 @@ The format is inspired by [Keep a Changelog].
 
 <!-- TOWNCRIER -->
 
+## 1.1.7 (2026-12-17)
+
+### Bug Fixes and Improvements
+
+- Show only Oasis-built dApps and tooling
+  ([#339](https://github.com/oasisprotocol/rose-app/issues/339))
+
 ## 1.1.6 (2026-04-23)
 
 ### Bug Fixes and Improvements
